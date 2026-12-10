@@ -14,7 +14,8 @@ O Gateway recebe uma lista de componentes eletrônicos, busca em vários fornece
 
 - [Proposta inicial do projeto](proposta.md): descrição informal do problema e do sistema.
 - [Análise de valor (Pirâmides B2B e B2C)](analise-de-valor.md): elementos de valor escolhidos e a justificativa de cada um.
-- [Partes interessadas e desejos (MoSCoW)](partes-interessadas.md): partes interessadas da Livraria Resolve e seus desejos priorizados.
+- [Partes interessadas e desejos (MoSCoW)](partes-interessadas.md): partes interessadas do Gateway e seus desejos priorizados.
+- [Histórias de usuário](historias-de-usuario.md): histórias de cada usuário, com critérios de confirmação.
 
 ## Links
 
