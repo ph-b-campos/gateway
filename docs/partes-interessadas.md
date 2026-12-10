@@ -1,4 +1,4 @@
-# Partes Interessadas do Projeto Gateway
+# Partes Interessadas
 
 | Parte Interessada | Necessidades | Motivações | Poder na organização | Influência no projeto | Poder (PLU) | Legitimidade (PLU) | Urgência (PLU) | Interesse | Engajamento |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@
 | Fornecedores / Distribuidores de componentes | Receber pedidos compatíveis com produtos, estoque e condições comerciais disponíveis | Realizar vendas e evitar pedidos inviáveis | BAIXO | MÉDIO | MÉDIO | MÉDIO | BAIXO | MÉDIO | NEUTRO |
 | Equipe de Desenvolvimento do Gateway | Ter requisitos claros, acesso às fontes de dados e critérios definidos para busca e comparação | Desenvolver um sistema funcional que resolva o problema proposto | BAIXO | ALTO | MÉDIO | ALTO | ALTO | ALTO | LIDERA |
 
-# Desejos das Partes Interessadas do Projeto Gateway
+# Desejos das Partes Interessadas
 
 | ID | Parte interessada | Desejo | MoSCoW |
 |---|---|---|---|
