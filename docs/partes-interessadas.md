@@ -1,6 +1,6 @@
 # Partes Interessadas
 
-| Parte Interessada | Necessidades | Motivações | Poder na organização | Influência no projeto | Poder (PLU) | Legitimidade (PLU) | Urgência (PLU) | Interesse | Engajamento |
+| Parte Interessada | Necessidades | Motivações | Poder na organização | Influência no projeto | Poder | Legitimidade | Urgência | Interesse | Engajamento |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Projetista / Engenheiro Eletrônico | Encontrar todos os componentes necessários, nas quantidades corretas, com preço e disponibilidade atualizados | Reduzir tempo gasto com compras e evitar erros ou falta de componentes | MÉDIO | ALTO | MÉDIO | ALTO | ALTO | ALTO | APÓIA |
 | Responsável pelo Setor de Compras | Receber opções de compra organizadas, fornecedores identificados e valores corretos | Tornar o processo de cotação e compra mais rápido e confiável | MÉDIO | ALTO | ALTO | ALTO | ALTO | ALTO | APÓIA |
