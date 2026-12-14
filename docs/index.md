@@ -16,6 +16,7 @@ O Gateway recebe uma lista de componentes eletrônicos, busca em vários fornece
 - [Análise de valor (Pirâmides B2B e B2C)](analise-de-valor.md): elementos de valor escolhidos e a justificativa de cada um.
 - [Partes interessadas e desejos (MoSCoW)](partes-interessadas.md): partes interessadas do Gateway e seus desejos priorizados.
 - [Histórias de usuário](historias-de-usuario.md): histórias de cada usuário, com critérios de confirmação.
+- [Casos de uso](casos-de-uso.md): diagrama de casos de uso e a descrição completa de três deles.
 
 ## Links
 
