@@ -90,6 +90,7 @@ O Gateway é a fronteira do sistema. À esquerda estão os atores com objetivos;
 
 - 9a.1 O projetista corrige os componentes ou o número de placas.
 - 9a.2 Volta ao passo 3.
+
 ## Montar carrinhos
 
 **Descrição feita por:** Maria Fernanda Debatin
@@ -162,6 +163,7 @@ O Gateway é a fronteira do sistema. À esquerda estão os atores com objetivos;
 - 8a.1 O sistema indica os itens atrasados.
 - 8a.2 O responsável por compras escolhe outra oferta.
 - 8a.3 Volta ao passo 4.
+
 ## Registrar compra
 
 **Descrição feita por:** Guilherme Cerqueira Lopes
